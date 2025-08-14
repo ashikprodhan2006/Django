@@ -1,0 +1,33 @@
+.box{
+    width: 100px;
+    height: 100px;
+    padding: 20px;
+    border: 1px solid gray;
+}
+.box-contenir{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    
+}
+
+input{
+    padding: 10px;
+    width: 40%;
+
+}
+#handleSrc{
+    padding: 5px;
+}
+.user{
+    padding: 20px;
+    border: 1px solid gray;
+    width: 150px;
+    height: 150px;
+    margin: 5px;
+}
+
+.user_contenir{
+    display: flex;
+    justify-content: center;
+}

@@ -1,0 +1,116 @@
+
+.box_item{
+    width: 400px;
+    height: 280px;
+    margin: auto;
+    margin-top: 45px;
+    padding: 27px;
+}
+
+.box_buttons{
+    width: 235px;
+    height: 40px;
+}
+.box_list{
+    background-color: rgba(48, 40, 40, 0.568);
+    padding: 5px;
+    font-size: 16px;
+    width: 85px;
+}
+
+.boox{
+    padding-bottom: 45px;
+}
+
+
+
+
+/* Box Item */
+.box_item {
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+    margin: auto;
+    margin-top: 45px;
+    padding: 27px;
+}
+
+/* Buttons */
+.box_buttons {
+    width: 100%;
+    max-width: 235px;
+    height: 40px;
+}
+
+/* Box List */
+.box_list {
+    background-color: rgba(48, 40, 40, 0.568);
+    padding: 5px;
+    font-size: 16px;
+    min-width: 85px;
+    text-align: center;
+}
+
+/* Boox */
+.boox {
+    padding-bottom: 45px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .container {
+        padding: 15px;
+    }
+
+    .d-flex {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .gap-5 {
+        gap: 10px !important;
+    }
+
+    .col-6 {
+        flex: 0 0 100%;
+        max-width: 100%;
+    }
+
+    .col-7 {
+        flex: 0 0 100%;
+        max-width: 100%;
+    }
+
+    .box_list {
+        font-size: 14px;
+        width: auto;
+    }
+
+    .box_buttons {
+        max-width: 100%;
+    }
+}
+
+@media (max-width: 576px) {
+    h1, h3, h5, p {
+        text-align: center;
+    }
+
+    .box_item {
+        padding: 15px;
+    }
+
+    .box_list {
+        font-size: 12px;
+        padding: 3px;
+    }
+
+    .btn {
+        font-size: 12px;
+        padding: 5px 10px;
+    }
+
+    .box_buttons {
+        font-size: 14px;
+    }
+}
